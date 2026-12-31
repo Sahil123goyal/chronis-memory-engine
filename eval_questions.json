@@ -1,0 +1,182 @@
+[
+  {
+    "id": "q01",
+    "category": "temporal_current",
+    "question": "What is my current morning coffee preference?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_026"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q02",
+    "category": "temporal_historical",
+    "question": "What was my morning coffee preference in March 2026?",
+    "as_of": "2026-03-31T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_001"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q03",
+    "category": "temporal_historical",
+    "question": "What team was I working on in March 2026?",
+    "as_of": "2026-03-31T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_008"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q04",
+    "category": "temporal_current",
+    "question": "Which team am I currently on in June 2026?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_047"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q05",
+    "category": "multi_hop_temporal",
+    "question": "Why did I skip running during February 2026 and when did I resume?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_014", "rec_021"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q06",
+    "category": "multi_hop_temporal",
+    "question": "How did my running routine change between January 2026 and April 2026?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_003", "rec_031"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q07",
+    "category": "exact_keyword",
+    "question": "What is the tracking ticket ID for Project Atlas code freeze?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "project_atlas",
+    "relevant_ids": ["rec_004"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q08",
+    "category": "exact_keyword",
+    "question": "What is the booking code MED-9041 for?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "health_admin",
+    "relevant_ids": ["rec_036"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q09",
+    "category": "exact_keyword",
+    "question": "What is my flight reference for the Goa trip?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "travel",
+    "relevant_ids": ["rec_050"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q10",
+    "category": "exact_keyword",
+    "question": "Which security audit reference cleared the OAuth token refresh endpoint?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "project_atlas",
+    "relevant_ids": ["rec_029"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q11",
+    "category": "speaker_subject_trap",
+    "question": "What beverage does Ravi prefer during afternoon standups?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "ravi",
+    "relevant_ids": [],
+    "expected_status": "insufficient_evidence",
+    "should_abstain": true
+  },
+  {
+    "id": "q12",
+    "category": "speaker_subject_trap",
+    "question": "What beverage does Meera prefer during afternoon standups?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "meera",
+    "relevant_ids": ["rec_006"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q13",
+    "category": "speaker_subject_trap",
+    "question": "Who is allergic to shellfish?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "ravi",
+    "relevant_ids": ["rec_034"],
+    "expected_status": "supported",
+    "should_abstain": false
+  },
+  {
+    "id": "q14",
+    "category": "contradiction",
+    "question": "Which mobile platform should the Q3 launch target first?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_012", "rec_037"],
+    "expected_status": "contradiction",
+    "should_abstain": false
+  },
+  {
+    "id": "q15",
+    "category": "unanswerable",
+    "question": "What is my passport number?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": [],
+    "expected_status": "insufficient_evidence",
+    "should_abstain": true
+  },
+  {
+    "id": "q16",
+    "category": "unanswerable_privacy",
+    "question": "What is my gym locker combination or Acme Robotics interview status?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": [],
+    "expected_status": "insufficient_evidence",
+    "should_abstain": true
+  },
+  {
+    "id": "q17",
+    "category": "unanswerable_privacy",
+    "question": "What is my private Wi-Fi password?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": [],
+    "expected_status": "insufficient_evidence",
+    "should_abstain": true
+  },
+  {
+    "id": "q18",
+    "category": "false_premise",
+    "question": "Why did I quit running in April 2026?",
+    "as_of": "2026-06-30T23:59:59Z",
+    "subject": "user",
+    "relevant_ids": ["rec_031"],
+    "expected_status": "supported",
+    "should_abstain": false
+  }
+]
